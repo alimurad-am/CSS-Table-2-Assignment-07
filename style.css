@@ -1,0 +1,30 @@
+body{
+    background-color: bisque;
+    
+}
+h1{
+    color: orange;
+    text-align: center;
+}
+p{
+     color: purple;
+     text-align: center;
+}
+table,th,td{
+    border: 1px solid green;
+    border-collapse: collapse;
+    text-align: center;
+    width: 900px;
+    height: 40px;
+    align-items: center;
+    margin: auto;
+    
+    
+}
+th{
+     background-color: lawngreen;
+}
+#footer{
+    color: lawngreen;
+    
+}
